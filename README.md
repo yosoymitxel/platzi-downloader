@@ -4,7 +4,7 @@ Visor para estudiar sin internet los cursos de tu propia cuenta de Platzi. Muest
 
 ![Pantalla de inicio, con datos de demostración](docs/screenshots/inicio.png)
 
-## Usarlo
+## Empezar de cero
 
 Necesita Windows, Python 3.9 o superior, ffmpeg y una cuenta activa de Platzi.
 
